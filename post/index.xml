@@ -13,8 +13,7 @@
         <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
         
         <guid>https://LiaoKuoCheng.github.io/p/vscode-%E7%92%B0%E5%A2%83%E4%B8%AD%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E6%BB%91%E9%BC%A0%E6%BB%BE%E8%BC%AA%E7%B8%AE%E6%94%BE%E5%AD%97%E9%AB%94%E5%A4%A7%E5%B0%8F/</guid>
-        <description>&lt;h2 id=&#34;vscode-環境中如何透過滑鼠滾輪調整字體大小&#34;&gt;VSCode 環境中，如何透過滑鼠滾輪調整字體大小？
-&lt;/h2&gt;&lt;p&gt;在使用 VSCode 撰寫程式時，如果覺得編輯器的字體太大或太小，可以透過滑鼠滾輪快速調整字體大小，不需要每次都進入設定頁面修改。&lt;/p&gt;
+        <description>&lt;p&gt;在使用 VSCode 撰寫程式時，如果覺得編輯器的字體太大或太小，如果可以透過滑鼠滾輪調整，那就太好了~&lt;/p&gt;
 &lt;h3 id=&#34;步驟一開啟設定settings&#34;&gt;步驟一：開啟設定（Settings）
 &lt;/h3&gt;&lt;p&gt;點選 VSCode 左下角的齒輪圖示，接著選擇 &lt;strong&gt;Settings（設定）&lt;/strong&gt;。&lt;/p&gt;
 &lt;h3 id=&#34;步驟二搜尋-mouse-wheel-zoom&#34;&gt;步驟二：搜尋 Mouse Wheel Zoom
