@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Visual Studio on Cheney&#39;s Blog</title>
+        <link>http://localhost:1313/tags/visual-studio/</link>
+        <description>Recent content in Visual Studio on Cheney&#39;s Blog</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-tw</language>
+        <copyright>Cheney</copyright>
+        <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/visual-studio/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>VSCode環境中，如何使用滑鼠滾輪縮放大小?</title>
+        <link>http://localhost:1313/p/vscode%E7%92%B0%E5%A2%83%E4%B8%AD%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E6%BB%91%E9%BC%A0%E6%BB%BE%E8%BC%AA%E7%B8%AE%E6%94%BE%E5%A4%A7%E5%B0%8F/</link>
+        <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+        
+        <guid>http://localhost:1313/p/vscode%E7%92%B0%E5%A2%83%E4%B8%AD%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E6%BB%91%E9%BC%A0%E6%BB%BE%E8%BC%AA%E7%B8%AE%E6%94%BE%E5%A4%A7%E5%B0%8F/</guid>
+        <description>&lt;h2 id=&#34;vscode環境如何透過滑鼠滾輪調整字體大小&#34;&gt;VSCode環境，如何透過滑鼠滾輪調整字體大小?
+&lt;/h2&gt;&lt;p&gt;點選左下角齒輪 -&amp;gt; setting -&amp;gt;&lt;/p&gt;
+&lt;p&gt;(&lt;img src=&#34;http://localhost:1313/p/vscode%E7%92%B0%E5%A2%83%E4%B8%AD%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E6%BB%91%E9%BC%A0%E6%BB%BE%E8%BC%AA%E7%B8%AE%E6%94%BE%E5%A4%A7%E5%B0%8F/image.png&#34;
+	width=&#34;361&#34;
+	height=&#34;357&#34;
+	srcset=&#34;http://localhost:1313/p/vscode%E7%92%B0%E5%A2%83%E4%B8%AD%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E6%BB%91%E9%BC%A0%E6%BB%BE%E8%BC%AA%E7%B8%AE%E6%94%BE%E5%A4%A7%E5%B0%8F/image_hu_bd3d9a7ee20d58e3.png 480w, http://localhost:1313/p/vscode%E7%92%B0%E5%A2%83%E4%B8%AD%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E6%BB%91%E9%BC%A0%E6%BB%BE%E8%BC%AA%E7%B8%AE%E6%94%BE%E5%A4%A7%E5%B0%8F/image_hu_adae8a64d40bb415.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;alt text&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;101&#34;
+		data-flex-basis=&#34;242px&#34;
+	
+&gt;)&lt;/p&gt;
+&lt;h2 id=&#34;參考資料&#34;&gt;參考資料
+&lt;/h2&gt;&lt;p&gt;&lt;a class=&#34;link&#34; href=&#34;https://www.erpking.com.tw/articlesContent.php?id=19&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;了解筆電電池健康度:壽命、健康度查詢與更換指南&lt;/a&gt;&lt;/p&gt;
+</description>
+        </item>
+        
+    </channel>
+</rss>

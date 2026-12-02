@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Visual Studio Code on Cheney&#39;s Blog</title>
+        <link>https://LiaoKuoCheng.github.io/tags/visual-studio-code/</link>
+        <description>Recent content in Visual Studio Code on Cheney&#39;s Blog</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-tw</language>
+        <copyright>Cheney</copyright>
+        <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://LiaoKuoCheng.github.io/tags/visual-studio-code/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>VSCode 環境中，如何使用滑鼠滾輪縮放字體大小？</title>
+        <link>https://LiaoKuoCheng.github.io/p/vscode-%E7%92%B0%E5%A2%83%E4%B8%AD%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E6%BB%91%E9%BC%A0%E6%BB%BE%E8%BC%AA%E7%B8%AE%E6%94%BE%E5%AD%97%E9%AB%94%E5%A4%A7%E5%B0%8F/</link>
+        <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+        
+        <guid>https://LiaoKuoCheng.github.io/p/vscode-%E7%92%B0%E5%A2%83%E4%B8%AD%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E6%BB%91%E9%BC%A0%E6%BB%BE%E8%BC%AA%E7%B8%AE%E6%94%BE%E5%AD%97%E9%AB%94%E5%A4%A7%E5%B0%8F/</guid>
+        <description>&lt;h2 id=&#34;vscode-環境中如何透過滑鼠滾輪調整字體大小&#34;&gt;VSCode 環境中，如何透過滑鼠滾輪調整字體大小？
+&lt;/h2&gt;&lt;p&gt;在使用 VSCode 撰寫程式時，如果覺得編輯器的字體太大或太小，可以透過滑鼠滾輪快速調整字體大小，不需要每次都進入設定頁面修改。&lt;/p&gt;
+&lt;h3 id=&#34;步驟一開啟設定settings&#34;&gt;步驟一：開啟設定（Settings）
+&lt;/h3&gt;&lt;p&gt;點選 VSCode 左下角的齒輪圖示，接著選擇 &lt;strong&gt;Settings（設定）&lt;/strong&gt;。&lt;/p&gt;
+&lt;h3 id=&#34;步驟二搜尋-mouse-wheel-zoom&#34;&gt;步驟二：搜尋 Mouse Wheel Zoom
+&lt;/h3&gt;&lt;p&gt;在設定搜尋欄輸入 &lt;code&gt;zoom&lt;/code&gt;，找到 &lt;strong&gt;Editor: Mouse Wheel Zoom&lt;/strong&gt; 選項。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://LiaoKuoCheng.github.io/p/vscode-%E7%92%B0%E5%A2%83%E4%B8%AD%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E6%BB%91%E9%BC%A0%E6%BB%BE%E8%BC%AA%E7%B8%AE%E6%94%BE%E5%AD%97%E9%AB%94%E5%A4%A7%E5%B0%8F/image.png&#34;
+	width=&#34;361&#34;
+	height=&#34;357&#34;
+	srcset=&#34;https://LiaoKuoCheng.github.io/p/vscode-%E7%92%B0%E5%A2%83%E4%B8%AD%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E6%BB%91%E9%BC%A0%E6%BB%BE%E8%BC%AA%E7%B8%AE%E6%94%BE%E5%AD%97%E9%AB%94%E5%A4%A7%E5%B0%8F/image_hu_bd3d9a7ee20d58e3.png 480w, https://LiaoKuoCheng.github.io/p/vscode-%E7%92%B0%E5%A2%83%E4%B8%AD%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E6%BB%91%E9%BC%A0%E6%BB%BE%E8%BC%AA%E7%B8%AE%E6%94%BE%E5%AD%97%E9%AB%94%E5%A4%A7%E5%B0%8F/image_hu_adae8a64d40bb415.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;101&#34;
+		data-flex-basis=&#34;242px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h3 id=&#34;步驟三啟用-mouse-wheel-zoom&#34;&gt;步驟三：啟用 Mouse Wheel Zoom
+&lt;/h3&gt;&lt;p&gt;勾選 &lt;strong&gt;Editor: Mouse Wheel Zoom&lt;/strong&gt;，即可啟用滑鼠滾輪縮放功能。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://LiaoKuoCheng.github.io/p/vscode-%E7%92%B0%E5%A2%83%E4%B8%AD%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E6%BB%91%E9%BC%A0%E6%BB%BE%E8%BC%AA%E7%B8%AE%E6%94%BE%E5%AD%97%E9%AB%94%E5%A4%A7%E5%B0%8F/image-1.png&#34;
+	width=&#34;958&#34;
+	height=&#34;607&#34;
+	srcset=&#34;https://LiaoKuoCheng.github.io/p/vscode-%E7%92%B0%E5%A2%83%E4%B8%AD%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E6%BB%91%E9%BC%A0%E6%BB%BE%E8%BC%AA%E7%B8%AE%E6%94%BE%E5%AD%97%E9%AB%94%E5%A4%A7%E5%B0%8F/image-1_hu_8f7be06934b6d51c.png 480w, https://LiaoKuoCheng.github.io/p/vscode-%E7%92%B0%E5%A2%83%E4%B8%AD%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E6%BB%91%E9%BC%A0%E6%BB%BE%E8%BC%AA%E7%B8%AE%E6%94%BE%E5%AD%97%E9%AB%94%E5%A4%A7%E5%B0%8F/image-1_hu_8e3002e765ef7c7b.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;157&#34;
+		data-flex-basis=&#34;378px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;h3 id=&#34;步驟四使用滑鼠滾輪調整字體大小&#34;&gt;步驟四：使用滑鼠滾輪調整字體大小
+&lt;/h3&gt;&lt;p&gt;設定完成後，回到程式碼編輯區：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Ctrl + 滑鼠滾輪向上&lt;/strong&gt;：放大字體。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ctrl + 滑鼠滾輪向下&lt;/strong&gt;：縮小字體。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;之後就可以依照自己的閱讀習慣，隨時調整編輯器的字體大小了！&lt;/p&gt;
+</description>
+        </item>
+        
+    </channel>
+</rss>
